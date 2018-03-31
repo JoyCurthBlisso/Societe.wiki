@@ -35,6 +35,8 @@ The fields I need to enter are:
 * Mark up retail factor - editable
 * Calculated retail from markup factor
 * Profit
+* Actions
+* Uses
 
 * Output Section - ability to add multiple
 * Qty
@@ -61,16 +63,32 @@ I need to see inventory on hand at that moment:
 name
 qty
 location
-date purchased or product created
+date purchased or product created.
+I'd like the ability to click on the name and either get the herb information or the product recipe.
 
 I need to see inventory sold:
 for a given date range with cost
 price sold
 discounted price
 profit margin
-then a sum of that cost
+then a sum of that cost 
+total sum of retail
+total sum of profit
+what did shopify say was my retail profit for the month (cash vs credit)
 
 I need to inventory I provided to cup of Joe:
+total inventory provided
+cost of inventory
 
+I need to be able to see my total profit/revenue/cost for a month/quarter/year; and now percents of that eg. 40 with a cap of 1500.
+
+
+I need to be able to see the 
+
+
+****Customer Search/Info Screen****
+
+As a customer I'd like to search by action, ailment or a product and get information back about it.
+I'd like to be able to email myself that information too.
 
 
