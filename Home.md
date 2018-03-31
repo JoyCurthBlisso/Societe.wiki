@@ -91,4 +91,22 @@ I need to be able to see the
 As a customer I'd like to search by action, ailment or a product and get information back about it.
 I'd like to be able to email myself that information too.
 
+Search - Name of Herb, essential oil or Latin Name, Ailment. Action
+CommonName herb
+Latin Name
+Action 
+Taste
+Energy
+Family
+Ayurvedic Name
+Parts used
+Native To
+Botantical Description
+Key Consitutents
+Image
+Recipes (new tables?)
+Contra-indications
+References
+
+
 
