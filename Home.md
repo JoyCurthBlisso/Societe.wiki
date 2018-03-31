@@ -51,4 +51,26 @@ The fields I need to enter are:
 
 * On save it updates raw materials (deletes), adds to shopify and removes raw materials from shopify too.
 
+****Inventory Report Page****
+As a business owner I need to be able to remove inventory.  I need to know if it's herb tax or going to cup of Joe or I comped some one. 
+
+****Inventory/Report Page****
+As a business owner I need to be able to see my inventory information so that I can manage my business.
+
+I need to see inventory on hand at that moment:
+name
+qty
+location
+date purchased or product created
+
+I need to see inventory sold:
+for a given date range with cost
+price sold
+discounted price
+profit margin
+then a sum of that cost
+
+I need to inventory I provided to cup of Joe:
+
+
 
