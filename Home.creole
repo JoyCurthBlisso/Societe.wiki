@@ -19,6 +19,8 @@ The fields I need to enter are:
 * Price per lb (calculated? or on inventory screen?)
 * **Size of bag for 1 oz package**
 
+**ABILITY TO UPLOAD AN IMAGE?**
+
 ****Add a New Societe Product****
 
 As a business owner, I would like to create a new product and save it, as well as delete the raw material inventory, so that I have accurate inventory. I would like this updated in shopify with the distribution channel.
@@ -46,6 +48,7 @@ The fields I need to enter are:
 * Ounces
 * Location
 * **Notes**
+**IMAGE**
 
 * Ability to Save: 
 * Custom Name
