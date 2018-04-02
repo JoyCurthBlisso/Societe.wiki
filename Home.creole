@@ -17,6 +17,7 @@ The fields I need to enter are:
 * My Retail Price per ounce or ML
 * Price
 * Price per lb (calculated? or on inventory screen?)
+* **Size of bag for 1 oz package**
 
 ****Add a New Societe Product****
 
@@ -37,17 +38,21 @@ The fields I need to enter are:
 * Profit
 * Actions
 * Uses
+* **Notes**
 
-* Output Section - ability to add multiple
+* Output Section - ability to add multiple of each:
 * Qty
 * Retail Cost
 * Ounces
 * Location
+* **Notes**
 
-* Ability to Save
+* Ability to Save: 
 * Custom Name
 * Notes
 * Recipe
+***lot #**
+**master recipe???**
 
 * Channels to sell - POS, Amazon, Etsy, Buy Button
 
@@ -82,8 +87,14 @@ cost of inventory
 
 I need to be able to see my total profit/revenue/cost for a month/quarter/year; and now percents of that eg. 40 with a cap of 1500.
 
+**I need to be able to query:**
+**what supplies are low?**
+**what inventory am i low on**
 
-I need to be able to see the 
+**what supplies are used in what recipes?**
+**what is my profit this month?** (I need a table for operating costs/overhead)
+
+**look for recipe**
 
 
 ****Customer Search/Info Screen****
@@ -91,7 +102,7 @@ I need to be able to see the
 As a customer I'd like to search by action, ailment or a product and get information back about it.
 I'd like to be able to email myself that information too.
 
-Search - Name of Herb, essential oil or Latin Name, Ailment. Action
+Search - Name of Herb, essential oil or Latin Name, Ailment, **product** Action
 CommonName herb
 Latin Name
 Action 
@@ -99,14 +110,15 @@ Taste
 Energy
 Family
 Ayurvedic Name
-Parts used
-Native To
+Parts used (table/join)
+Native To (table/join)
 Botantical Description
-Key Consitutents
-Image
-Recipes (new tables?)
-Contra-indications
+Key Consitutents (table/Join)
+Image (multiple)
+Recipes (new tables?/join)
+Contra-indications (table/join)
 References
+**Notes**
 
 
 
